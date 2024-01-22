@@ -1,5 +1,3 @@
-# 🧰 Bootstrapper
-
 A utility function used to load any persistent systems required at Runtime (e.g. `AudioManager`). Simply including this file in the project will automatically attempt to load the Prefab "Systems" Before the first scene loads. In the Editor hierarchy, a GameObject named "GlobalSystems" gets added to DontDestroyOnLoad when the runtime is initalized.
 
 To use this script properly simply add the appropriate prefab to the [Resources](https://docs.unity3d.com/2023.3/Documentation/ScriptReference/Resources.html) folder of the project.
