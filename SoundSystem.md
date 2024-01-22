@@ -1,3 +1,5 @@
+(Please note this documentation is still a work in progress)
+
 Use this simple sound system by importing the `SoundSystem` namespace into a file.
 
 ## 🎵 Sound
